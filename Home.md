@@ -1,1 +1,1 @@
-Welcome to the ash wiki!
+# Ash Wiki
