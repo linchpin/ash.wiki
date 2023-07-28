@@ -23,4 +23,4 @@ This is an automatically generated documentation for **Ash**.
 
 
 ***
-> Automatically generated from source code comments on 2023-06-02 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated from source code comments on 2023-07-28 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
